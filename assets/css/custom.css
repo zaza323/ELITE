@@ -185,3 +185,9 @@ html[dir="rtl"] .vs-hero-wrapper .hero-title {
   font-weight: 800 !important;
   line-height: 1.3 !important;
 }
+
+/* Doctor cards: show the whole portrait (photos are 4:5), not a thin slice */
+.team-img-container {
+  height: auto !important;
+  aspect-ratio: 4 / 5;
+}
