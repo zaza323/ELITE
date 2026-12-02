@@ -62,6 +62,8 @@
   var DOCTORS = {
     "Cardiology": [["doctor_1_name", "Dr. Abdullah Haidmous"]],
     "Pediatrics": [["doctor_3_name", "Dr. Yazan Mousa Maqdadi"]],
+    "Internal Medicine": [["doctor_sufyan_name", "Dr. Sufyan Obeid"]],
+    "Obstetrics & Gynecology": [["doctor_dana_name", "Dr. Dana Suleiman"]],
     "Internal Medicine & Gastroenterology": [["doctor_15_name", "Dr. Yazeed Al Halayqa"]],
     "Internal Medicine & Nephrology": [["doctor_14_name", "Dr. Mohammed Thneibat"]],
     "Pulmonology & Allergy": [["doctor_13_name", "Dr. Ahmed Al-Khayat"]],
